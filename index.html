@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Lets Go Easy</title>
+  <script>
+    var ua = navigator.userAgent || navigator.vendor || window.opera;
+
+    if (/android/i.test(ua)) {
+      window.location.href = "https://play.google.com/store/apps/details?id=com.letsgoapp.user";
+    } 
+    else if (/iPhone|iPad|iPod/i.test(ua)) {
+      window.location.href = "https://apps.apple.com/tr/app/lets-go-easy/id6756058066";
+    } 
+    else {
+      document.write("Lütfen mobil cihazdan giriş yapın");
+    }
+  </script>
+</head>
+<body>
+</body>
+</html>
